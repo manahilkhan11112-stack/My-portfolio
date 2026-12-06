@@ -19,6 +19,6 @@ Exploring new technologies and building projects.
 - C Programming Tasks
 
 # Connect With Me
-- GitHub: [Your Username](https://github.com/your-manahilkhan11112-stack)
+- GitHub: [manahilkhan11112-stack](https://github.com/manahilkhan11112-stack)
 
  Thanks for visiting!
