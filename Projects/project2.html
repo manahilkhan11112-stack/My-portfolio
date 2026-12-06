@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Learning Hub</title>
+</head>
+<body>
+
+    <!--header-->
+    <header>
+        <h1>HTML Learning Hub</h1>
+        <p><b>Learn HTML from the basic to advanced</b></p>    
+
+        <hr>
+
+        <nav>
+            <a href="#Home">Home</a> |
+            <a href="#About HTML">About HTML</a> |
+            <a href="#Topics">Topics</a> |
+            <a href="#Videos">Videos</a> |
+            <a href="#Sign up">Sign Up</a>
+        </nav>
+    </header>
+
+    <hr>
+
+
+    <main>
+        <!-- Home -->
+         <section id="Home">
+            <h2>Welcome to HTML Learning Hub</h2>
+
+                <p>
+                <b>HTML</b> stands for <i><b>Hyper Text Markup Language</b></i>.
+                It is the standard markup language for creating web pages.
+            </p>
+
+            <p>
+                Start Learning HTML and build your first webpage!
+            </p>
+
+            <hr>
+
+            <h2>What You Will Learn?</h2>
+
+            <!-- Required Table -->
+            <table border="1" cellpadding="10">
+                <tr>
+                    <th>HTML Topics</th>
+                    <th>What You Will Learn</th>
+                </tr>
+
+                <tr>
+                    <td>Introduction to HTML</td>
+                    <td>Basic concepts and structure</td>
+                </tr>
+
+                <tr>
+                    <td>Headings Paragraphs</td>
+                    <td>Creating and using headings and paragraphs</td>
+                </tr>
+
+                <tr>
+                    <td>Links</td>
+                    <td>How to create hyper links</td>
+                </tr>
+
+                <tr>
+                    <td>Images</td>
+                    <td>How to insert images to webpages</td>
+                </tr>
+
+                <tr>
+                    <td>List</td>
+                    <td>Ordered and unordered lists</td>
+                </tr>
+
+                <tr>
+                    <td>Tables</td>
+                    <td>How to create tables</td>
+                </tr>
+
+                <tr>
+                    <td>Forms </td>
+                    <td>How to create and use HTML forms</td>
+                </tr>
+
+                <tr>
+                    <td>Multimedia</td>
+                    <td>How to embed audio and video in webpages</td>
+                </tr>
+            </table>
+        </section>
+
+        <hr>
+
+        <!--About HTML-->
+        <section id="about"> 
+
+            <h2>What is HTML?</h2>
+
+            <P>
+                HTML is a markup language that is used to create webpages. 
+                HTML uses a system of tags and attributes to define the structure and content of a webpage.
+                These tags and attributes are used to tell the browser how to display the content.
+            </P>
+
+            <h3>Example of HTML:</h3>
+
+            <pre>
+                &lt;h1&gt;Hello World&lt;/h1&gt;
+                &lt;p&gt;This is my first webpage.&lt;/p&gt;
+            </pre>
+
+            <h3>Basic HTML Tags</h3>
+            
+            <ul>
+                <li>&lt;h1&gt; Heading </li>
+                <li>&lt;p&gt; Paragraphs </li>
+                <li>&lt;a&gt; Links </li>
+                <li>&lt;img&gt;Image</li>
+                <li>&lt;table&gt;Table</li>
+                <li>&lt;Forms&gt;Form</li>   
+            </ul>
+        </section>
+
+        <hr>
+
+        <!--Topics-->
+        <section id="Topics">
+
+            <h2>Important HTML Topics</h2>
+
+            <h3>1. Headingd</h3>
+            <p>
+                HTML provides headings from h1 to h6
+            </p>
+            
+            <h3>2.Links</h3>
+            <p>
+                Allow user to visits another webpages
+            </p>
+            <a 
+                href="http://www.google.com"target="black">
+            Visit Google
+            </a>
+
+            <h3>3.lists</h3>
+        <ol>
+            <li>HTML Basics</li>
+        <li>HTML Tags</li>
+            <li>HTML Forms</li>
+        </ol>   
+        
+        <h3>4.Images</h3>
+        <p>
+            Images can be added by usings &lt;img&gt;tags
+        </p>
+
+        <img src="portfolio/.My picture" alt="HTML Example">
+        </section>
+
+        <hr>
+
+        <!--Videos-->
+        <section id="Videos">
+
+            <h2>HTML Learning Videos</h2>
+
+            <p>
+                Watch HTML Tutorial from Apna College:
+                <a href="https://youtu.be/HcOc7P5BMi4?si=a-DO02iMul8oXzBD"  
+                    target="_blank">
+                    Visit Apna College Youtube Channel
+                </a>
+            </p>
+            
+            <h3>HTML Tutorial</h3>
+            <iframe
+            width="560" height="315" src="https://www.youtube.com/embed/HcOc7P5BMi4?si=rImfKpwGrnpn3Jwy"  frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen
+            title="HTML Tutorial">
+            </iframe>
+        </section>
+
+        <hr>
+
+        <!--Signup page-->
+        <section id="Signup">
+
+            <h2>Join HTML Learning Hub</h2>
+
+            <p>Sign up to start your HTML journey!</p>
+
+            <from>
+                <label>Full Name:</label> <br>
+                <input type="text" name="name" required>
+                <br><br>
+                
+                <label>Email:</label> <br>
+                <input type="Email" name="email" required>
+                <br><br> 
+
+                <label>Password:</label> <br>
+                <input type="Password" name="password" required>
+                <br><br>
+
+                <label> Choose your level</label>
+                <br>
+                <select name="level"> 
+                    <options>Beginner</options>
+                    <opton>Intermediate</opton>
+                    <option>Advance</option>
+                </select>
+                <br><br>
+
+                <label> Why do you want to learn HTML?</label>
+                <br>
+                <textarea row="5" column="40"></textarea>
+                <br><br>
+
+                <input type="submit" value="Sign up">
+            </from>
+        </section>
+    </main>
+    
+    <!--Footer-->
+    <footer>
+
+        <h3>HTML Learning Hub</h3>
+
+        <P>
+            Learn HTML. Build Website. Create Your Future.
+        </P>
+    </footer>
+    </body>
+    </html>

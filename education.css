@@ -1,0 +1,286 @@
+```css
+/* =========================
+   GENERAL
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #0f172a;
+    color: #e2e8f0;
+    line-height: 1.6;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+header {
+    background:
+        radial-gradient(circle at top right, #164e63 0%, transparent 40%),
+        #0f172a;
+    padding: 60px 10% 40px;
+    border-bottom: 1px solid #1e293b;
+}
+
+header h1 {
+    font-size: 58px;
+    color: #f8fafc;
+    margin-bottom: 10px;
+    letter-spacing: 2px;
+}
+
+header h3 {
+    font-size: 22px;
+    color: #38bdf8;
+    font-weight: normal;
+}
+
+
+/* =========================
+   MAIN CONTENT
+========================= */
+
+main {
+    background: #0f172a;
+    padding: 50px 10% 80px;
+    min-height: 600px;
+}
+
+main p {
+    max-width: 900px;
+    color: #94a3b8;
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+
+/* =========================
+   EDUCATION
+========================= */
+
+main h2 {
+    font-size: 44px;
+    color: #f8fafc;
+    margin: 35px 0 25px;
+}
+
+main h2 u {
+    text-decoration-color: #38bdf8;
+    text-underline-offset: 8px;
+}
+
+main p:nth-of-type(2),
+main p:nth-of-type(3),
+main p:nth-of-type(4) {
+    line-height: 1.8;
+}
+
+
+/* =========================
+   UNIVERSITY LINK
+========================= */
+
+main a {
+    display: inline-block;
+    color: #38bdf8;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+main a:hover {
+    color: #7dd3fc;
+    text-decoration: underline;
+}
+
+
+/* =========================
+   RELEVANT SUBJECTS
+========================= */
+
+main h3 {
+    color: #f8fafc;
+    font-size: 26px;
+    margin-top: 35px;
+    margin-bottom: 18px;
+}
+
+main h3 u {
+    text-decoration-color: #38bdf8;
+    text-underline-offset: 6px;
+}
+
+main ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+main ul li {
+    background: #1e293b;
+    color: #cbd5e1;
+    padding: 12px 22px;
+    border-radius: 8px;
+    border: 1px solid #334155;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+main ul li:hover {
+    border-color: #38bdf8;
+    color: #38bdf8;
+    transform: translateY(-3px);
+}
+
+
+/* =========================
+   CURRENTLY LEARNING
+========================= */
+
+main ul:last-of-type li {
+    background: #111827;
+    border: 1px solid #334155;
+}
+
+main ul:last-of-type li:hover {
+    background: #1e293b;
+    border-color: #38bdf8;
+}
+
+
+/* =========================
+   FOOTER / CAREER GOAL
+========================= */
+
+footer {
+    background: #020617;
+    color: #64748b;
+    padding: 35px 10%;
+    border-top: 1px solid #1e293b;
+}
+
+footer p {
+    max-width: 1000px;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+footer p:last-child {
+    margin-bottom: 0;
+}
+
+footer u {
+    color: #38bdf8;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+
+    header {
+        padding: 45px 7% 30px;
+    }
+
+    header h1 {
+        font-size: 40px;
+    }
+
+    header h3 {
+        font-size: 18px;
+    }
+
+    main {
+        padding: 35px 7% 60px;
+    }
+
+    main h2 {
+        font-size: 34px;
+    }
+
+    main h3 {
+        font-size: 23px;
+    }
+
+    main p {
+        font-size: 16px;
+    }
+
+    main a {
+        font-size: 17px;
+    }
+
+    main ul {
+        gap: 12px;
+    }
+
+    main ul li {
+        padding: 10px 16px;
+        font-size: 15px;
+    }
+
+    footer {
+        padding: 30px 7%;
+    }
+
+    footer p {
+        font-size: 15px;
+    }
+}
+
+
+/* =========================
+   SMALLER MOBILE SCREENS
+========================= */
+
+@media (max-width: 480px) {
+
+    header h1 {
+        font-size: 32px;
+    }
+
+    header h3 {
+        font-size: 16px;
+    }
+
+    main h2 {
+        font-size: 29px;
+    }
+
+    main h3 {
+        font-size: 21px;
+    }
+
+    main ul {
+        gap: 10px;
+    }
+
+    main ul li {
+        padding: 9px 13px;
+        font-size: 14px;
+    }
+
+    footer {
+        padding: 25px 7%;
+    }
+}
+```

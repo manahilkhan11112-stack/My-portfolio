@@ -1,0 +1,425 @@
+/* =========================
+   GENERAL
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #0f172a;
+    color: #e2e8f0;
+    line-height: 1.6;
+}
+
+
+/* =========================
+   NAVBAR
+========================= */
+
+header {
+    background: #0f172a;
+    padding: 20px 5%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid #1e293b;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+nav h2 {
+    color: #38bdf8;
+    font-size: 24px;
+    white-space: nowrap;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+nav ul li a {
+    color: #cbd5e1;
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #38bdf8;
+}
+
+
+/* =========================
+   ALL SECTIONS
+========================= */
+
+section {
+    padding: 100px 10%;
+    min-height: 60vh;
+    scroll-margin-top: 80px;
+}
+
+section h2 {
+    font-size: 36px;
+    margin-bottom: 30px;
+    color: #f8fafc;
+}
+
+
+/* =========================
+   HOME
+========================= */
+
+#home {
+    min-height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+
+    background:
+        radial-gradient(circle at top right, #164e63 0%, transparent 35%),
+        #0f172a;
+}
+
+#home h1 {
+    font-size: 58px;
+    color: #f8fafc;
+    margin-bottom: 10px;
+}
+
+#home h2 {
+    font-size: 28px;
+    color: #38bdf8;
+    margin-bottom: 20px;
+}
+
+#home p {
+    max-width: 650px;
+    font-size: 18px;
+    color: #94a3b8;
+    margin-bottom: 30px;
+}
+
+
+/* =========================
+   HOME BUTTONS
+========================= */
+
+#home a {
+    display: inline-block;
+    padding: 13px 25px;
+    margin-right: 12px;
+    margin-bottom: 10px;
+    background: #38bdf8;
+    color: #0f172a;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+#home a:hover {
+    background: #7dd3fc;
+    transform: translateY(-3px);
+}
+
+
+/* =========================
+   ABOUT
+========================= */
+
+#about {
+    background: #111827;
+}
+
+#about p {
+    max-width: 800px;
+    color: #94a3b8;
+    font-size: 17px;
+    margin-bottom: 18px;
+}
+
+
+/* =========================
+   SKILLS
+========================= */
+
+#skills {
+    background: #0f172a;
+}
+
+#skills ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    list-style: none;
+}
+
+#skills li {
+    background: #1e293b;
+    color: #cbd5e1;
+    padding: 13px 22px;
+    border-radius: 8px;
+    border: 1px solid #334155;
+    transition: 0.3s;
+}
+
+#skills li:hover {
+    border-color: #38bdf8;
+    color: #38bdf8;
+    transform: translateY(-3px);
+}
+
+
+/* =========================
+   PROJECTS
+========================= */
+
+#projects {
+    background: #111827;
+}
+
+#projects article {
+    max-width: 750px;
+    background: #1e293b;
+    padding: 28px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    border: 1px solid #334155;
+    transition: 0.3s;
+}
+
+#projects article:hover {
+    transform: translateY(-5px);
+    border-color: #38bdf8;
+}
+
+#projects article h3 {
+    color: #f8fafc;
+    font-size: 23px;
+    margin-bottom: 10px;
+}
+
+#projects article p {
+    color: #94a3b8;
+    margin-bottom: 15px;
+}
+
+#projects article a {
+    display: inline-block;
+    color: #38bdf8;
+    text-decoration: none;
+    font-weight: bold;
+    margin-right: 8px;
+    transition: 0.3s;
+}
+
+#projects article a:hover {
+    color: #7dd3fc;
+    text-decoration: underline;
+}
+
+
+/* =========================
+   EDUCATION
+========================= */
+
+#education {
+    background: #0f172a;
+    min-height: 600px;
+    padding: 30px 10% 100px;
+}
+
+#education h2 {
+    font-size: 44px;
+    margin-bottom: 45px;
+    color: #f8fafc;
+}
+
+#education h3 {
+    color: #f8fafc;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+#education p {
+    color: #94a3b8;
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+/* Education link matches Project links */
+
+#education a {
+    display: inline-block;
+    color: #38bdf8;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#education a:hover {
+    color: #7dd3fc;
+    text-decoration: underline;
+}
+
+
+/* =========================
+   CONTACT
+========================= */
+
+#contact {
+    background: #111827;
+    min-height: 250px;
+    padding: 30px 10% 50px;
+}
+
+#contact h2 {
+    color: #f8fafc;
+    font-size: 44px;
+    margin-bottom: 40px;
+}
+
+#contact p {
+    color: #94a3b8;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+#contact a {
+    color: #38bdf8;
+    text-decoration: none;
+    margin-right: 25px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#contact a:hover {
+    color: #7dd3fc;
+    text-decoration: underline;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background: #020617;
+    color: #64748b;
+    text-align: center;
+    padding: 25px;
+    border-top: 1px solid #1e293b;
+}
+
+
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+
+    header {
+        padding: 18px 5%;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav ul {
+        gap: 15px;
+        justify-content: center;
+    }
+
+    section {
+        padding: 70px 7%;
+    }
+
+    #home {
+        min-height: 80vh;
+    }
+
+    #home h1 {
+        font-size: 40px;
+    }
+
+    #home h2 {
+        font-size: 23px;
+    }
+
+    #home p {
+        font-size: 16px;
+    }
+
+    #education {
+        padding: 30px 7% 70px;
+        min-height: 450px;
+    }
+
+    #education h2,
+    #contact h2 {
+        font-size: 34px;
+        margin-bottom: 35px;
+    }
+
+    #education h3 {
+        font-size: 23px;
+    }
+
+    #education p,
+    #education a,
+    #contact p {
+        font-size: 17px;
+    }
+
+    #contact {
+        padding: 30px 7% 50px;
+        min-height: 220px;
+    }
+}
+
+
+/* Smaller mobile screens */
+
+@media (max-width: 480px) {
+
+    #home h1 {
+        font-size: 34px;
+    }
+
+    #home h2 {
+        font-size: 21px;
+    }
+
+    nav ul {
+        gap: 12px;
+    }
+
+    #education h3 {
+        font-size: 21px;
+    }
+
+    #projects article {
+        padding: 20px;
+    }
+}
